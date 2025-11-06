@@ -1,0 +1,15 @@
+{
+  "name": "create-cli-commands",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "count": "node index.js count"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^14.0.2"
+  }
+}
